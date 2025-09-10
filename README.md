@@ -17,6 +17,6 @@ Dentro de cada unha destas carpetas, atopamos dúas carpetas máis. Unha que con
 
 NOTA: os datasets deben descargarse previamente.
 
-### Conjunto de Datos
+### Conxunto de Datos
 
 Os datos utilizados neste proxecto son o conxunto MNIST, o conxunto CIFAR10 e CIFAR100, os cales obtéñense directamente de *torchvision.datasets*.

@@ -1,0 +1,5 @@
+
+.DS_Store
+dfs_CIFAR10/datasets/
+*.pyc
+src/prueba.ipynb
